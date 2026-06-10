@@ -1,0 +1,20 @@
+Assignments :
+1. Draw a Butterfly Pattern.
+2. Convert Negative number to Binary and vice versa.
+3. Figure out how to find if a number is power of 2 without any loop.
+4. Write a function to reverse a integer.
+5. WAF to calculate sum and product of all numbers in an array.
+6. WAF to swap min & max number of an array.
+7. Write a function to print all the unique values in an array.
+8. WAF to print intersection of 2 arrays.
+
+Some Miscellaneous Concepts to Remember : 
+1. Operator Precedence
+2. Scope of Variable
+3. Modifiers of Basic Datatypes
+    ex. long , short , long long , signed , unsigned
+
+OOPS :-
+1. Shallow and Deep Copy
+2. Destructor
+     
